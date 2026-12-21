@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Party Shoutout
 
 A lightweight, real-time shoutout website for DJ sets, parties, and live events. Guests can send messages from their phones, while an admin selects which message appears on a fullscreen display.
@@ -129,3 +130,7 @@ Changing the username or password in the frontend JavaScript does not secure the
 ## Credits
 
 Developed by [PRMN](https://github.com/lordzlasher).
+=======
+# party-shoutout
+A real-time DJ &amp; event shoutout website. Collect messages from guests, manage them through an admin dashboard, and display live shoutouts on LED screens. Built with Netlify Functions and Netlify Blobs — no SQL database required.
+>>>>>>> 840e71e16b2c48a52cd7d5f80ea5644b766eff20
